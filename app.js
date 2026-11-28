@@ -28,6 +28,17 @@
   function hide(id) { $(id).classList.add("hidden"); }
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  // Many choices are stored as bare TeX ("\frac{3}{2}", "x=-6") with no $ delimiters,
+  // which MathJax skips. Typeset any choice that reads as math so it matches the stem and
+  // solution. A choice with real words ("It is at rest") stays text, but lone variable
+  // letters in it ("f has no local minimum", "p-series") are still typeset.
+  function mathChoice(c) {
+    c = String(c);
+    if (c.indexOf("$") !== -1) return c;
+    var bare = c.replace(/\\text\{[^}]*\}/g, "").replace(/\\[a-zA-Z]+/g, "");
+    if (!/[A-Za-z]{3,}/.test(bare)) return "$" + c + "$";
+    return c.replace(/(^|[\s(])([b-zB-HJ-Z])(?=$|[\s,.;:)\-])/g, "$1$$$2$$");
+  }
   function typeset(node) { if (window.MathJax && window.MathJax.typesetPromise) window.MathJax.typesetPromise(node ? [node] : undefined).catch(function () {}); }
 
   function screens() { return ["selection-screen", "quiz-screen", "results-screen"]; }
@@ -272,7 +283,7 @@
     var box = $("choices");
     q.choices.forEach(function (choice, i) {
       var b = el("button", "choice"); b.type = "button";
-      b.innerHTML = '<span class="letter">' + LETTERS[i] + '</span><span class="ctext">' + choice + '</span>' +
+      b.innerHTML = '<span class="letter">' + LETTERS[i] + '</span><span class="ctext">' + mathChoice(choice) + '</span>' +
         '<span class="tag ok">' + OK_TAG + 'Correct answer</span><span class="tag miss">' + MISS_TAG + 'Your answer</span>';
       b.addEventListener("click", function () { selectAnswer(i, b); });
       box.appendChild(b);
