@@ -694,7 +694,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "id": "g-u2-21",
     "unit": 2,
     "course": "AB/BC",
-    "topic": "Derivatives of e^x, ln x, sin, cos",
+    "topic": "Power rule",
     "difficulty": "Easy",
     "stem": "Find $\\dfrac{d}{dx}\\left[7\\right]$.",
     "choices": [
@@ -938,13 +938,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "difficulty": "Medium",
     "stem": "If $x^{2}+y^{2}=1$, find $\\dfrac{dy}{dx}$.",
     "choices": [
-      "\\dfrac{x^{1}}{y^{1}}",
-      "-\\dfrac{x^{1}}{y^{1}}",
+      "\\dfrac{x}{y}",
       "-\\dfrac{x}{y}",
-      "-\\dfrac{y^{1}}{x^{1}}"
+      "-\\dfrac{y}{x}",
+      "\\dfrac{1-x^2}{2y}"
     ],
     "answer": 1,
-    "solution": "Differentiate implicitly: $2x^{1}+2y^{1}y'=0$, so $y'=-\\dfrac{x^{1}}{y^{1}}$."
+    "solution": "Differentiate implicitly: $2x+2y\\,y'=0$, so $y'=-\\dfrac{x}{y}$."
   },
   {
     "id": "g-u3-16",
@@ -1288,7 +1288,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=9$ to estimate $f'(9)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=9$ is $L(x)=f(9)+m(x-9)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{3}",
       "\\frac{1}{6}",
@@ -1304,7 +1304,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=16$ to estimate $f'(16)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=16$ is $L(x)=f(16)+m(x-16)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{4}",
       "4",
@@ -1320,7 +1320,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=25$ to estimate $f'(25)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=25$ is $L(x)=f(25)+m(x-25)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{25}",
       "\\frac{1}{5}",
@@ -1336,7 +1336,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=4$ to estimate $f'(4)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=4$ is $L(x)=f(4)+m(x-4)$. What is the slope $m$?",
     "choices": [
       "0",
       "\\frac{1}{2}",
@@ -1352,7 +1352,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=36$ to estimate $f'(36)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=36$ is $L(x)=f(36)+m(x-36)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{12}",
       "6",
@@ -1466,13 +1466,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "difficulty": "Easy",
     "stem": "On what interval is $f(x)=2x^{2} - 8x$ decreasing?",
     "choices": [
-      "(4, \\infty)",
-      "(0,8)",
+      "(2, \\infty)",
+      "(0,4)",
       "(-\\infty,\\infty)",
-      "(-\\infty, 4)"
+      "(-\\infty, 2)"
     ],
     "answer": 3,
-    "solution": "$f'(x)=4x - 8<0$ for $x<4$."
+    "solution": "$f'(x)=4x - 8<0$ for $x<2$, so $f$ is decreasing on $(-\\infty,2)$."
   },
   {
     "id": "g-u5-8",
@@ -1514,13 +1514,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "difficulty": "Easy",
     "stem": "On what interval is $f(x)=2x^{2} - 4x$ decreasing?",
     "choices": [
-      "(2, \\infty)",
+      "(1, \\infty)",
       "(-\\infty,\\infty)",
-      "(-\\infty, 2)",
-      "(0,4)"
+      "(-\\infty, 1)",
+      "(0,2)"
     ],
     "answer": 2,
-    "solution": "$f'(x)=4x - 4<0$ for $x<2$."
+    "solution": "$f'(x)=4x - 4<0$ for $x<1$, so $f$ is decreasing on $(-\\infty,1)$."
   },
   {
     "id": "g-u5-11",
@@ -1611,7 +1611,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "stem": "For $f(x)=x^2$ on $[0,2]$, find the value $c$ from the Mean Value Theorem.",
     "choices": [
       "c=0",
-      "0",
+      "\\text{No such } c \\text{ exists}",
       "c=2",
       "c=1"
     ],
@@ -1626,7 +1626,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "difficulty": "Medium",
     "stem": "For $f(x)=x^2$ on $[0,4]$, find the value $c$ from the Mean Value Theorem.",
     "choices": [
-      "0",
+      "\\text{No such } c \\text{ exists}",
       "c=0",
       "c=4",
       "c=2"
@@ -1660,7 +1660,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "choices": [
       "c=0",
       "c=3",
-      "0",
+      "\\text{No such } c \\text{ exists}",
       "c=6"
     ],
     "answer": 1,
@@ -1864,7 +1864,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Fundamental Theorem of Calculus",
     "difficulty": "Medium",
-    "stem": "If $g(x)=\\displaystyle\\int_0^x \\sin(x^2)\\,dt$ (with $t$ in place of $x$ inside), find $g'(x)$.",
+    "stem": "If $g(x)=\\displaystyle\\int_0^x \\sin(t^2)\\,dt$, find $g'(x)$.",
     "choices": [
       "x\\,\\sin(x^2)",
       "0",
@@ -1872,7 +1872,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
       "\\int \\sin(x^2)"
     ],
     "answer": 2,
-    "solution": "By the Fundamental Theorem of Calculus, $g'(x)$ is the integrand evaluated at $x$."
+    "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\sin(x^2)$."
   },
   {
     "id": "g-u6-14",
@@ -1880,7 +1880,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Fundamental Theorem of Calculus",
     "difficulty": "Medium",
-    "stem": "If $g(x)=\\displaystyle\\int_0^x \\cos(3x)\\,dt$ (with $t$ in place of $x$ inside), find $g'(x)$.",
+    "stem": "If $g(x)=\\displaystyle\\int_0^x \\cos(3t)\\,dt$, find $g'(x)$.",
     "choices": [
       "\\int \\cos(3x)",
       "0",
@@ -1888,7 +1888,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
       "\\cos(3x)"
     ],
     "answer": 3,
-    "solution": "By the Fundamental Theorem of Calculus, $g'(x)$ is the integrand evaluated at $x$."
+    "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\cos(3x)$."
   },
   {
     "id": "g-u6-15",
@@ -1896,7 +1896,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Fundamental Theorem of Calculus",
     "difficulty": "Medium",
-    "stem": "If $g(x)=\\displaystyle\\int_0^x e^{x^3}\\,dt$ (with $t$ in place of $x$ inside), find $g'(x)$.",
+    "stem": "If $g(x)=\\displaystyle\\int_0^x e^{t^3}\\,dt$, find $g'(x)$.",
     "choices": [
       "e^{x^3}",
       "x\\,e^{x^3}",
@@ -1904,7 +1904,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
       "\\int e^{x^3}"
     ],
     "answer": 0,
-    "solution": "By the Fundamental Theorem of Calculus, $g'(x)$ is the integrand evaluated at $x$."
+    "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=e^{x^3}$."
   },
   {
     "id": "g-u6-16",
@@ -1912,7 +1912,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Fundamental Theorem of Calculus",
     "difficulty": "Medium",
-    "stem": "If $g(x)=\\displaystyle\\int_0^x \\sqrt{x^4+1}\\,dt$ (with $t$ in place of $x$ inside), find $g'(x)$.",
+    "stem": "If $g(x)=\\displaystyle\\int_0^x \\sqrt{t^4+1}\\,dt$, find $g'(x)$.",
     "choices": [
       "0",
       "\\int \\sqrt{x^4+1}",
@@ -1920,7 +1920,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
       "x\\,\\sqrt{x^4+1}"
     ],
     "answer": 2,
-    "solution": "By the Fundamental Theorem of Calculus, $g'(x)$ is the integrand evaluated at $x$."
+    "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\sqrt{x^4+1}$."
   },
   {
     "id": "g-u6-17",
@@ -2229,7 +2229,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   {
     "id": "g-u7-16",
     "unit": 7,
-    "course": "AB/BC",
+    "course": "BC",
     "topic": "Euler's method (BC)",
     "difficulty": "Hard",
     "stem": "Given $\\dfrac{dy}{dx}=x+y$ and $y(0)=1$, use Euler's method with $\\Delta x=1$ to estimate $y(1)$.",
@@ -2245,7 +2245,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   {
     "id": "g-u7-17",
     "unit": 7,
-    "course": "AB/BC",
+    "course": "BC",
     "topic": "Euler's method (BC)",
     "difficulty": "Hard",
     "stem": "Given $\\dfrac{dy}{dx}=x+y$ and $y(0)=2$, use Euler's method with $\\Delta x=1$ to estimate $y(1)$.",
@@ -2261,7 +2261,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   {
     "id": "g-u7-18",
     "unit": 7,
-    "course": "AB/BC",
+    "course": "BC",
     "topic": "Euler's method (BC)",
     "difficulty": "Hard",
     "stem": "Given $\\dfrac{dy}{dx}=x+y$ and $y(1)=1$, use Euler's method with $\\Delta x=1$ to estimate $y(2)$.",
@@ -2277,7 +2277,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   {
     "id": "g-u7-19",
     "unit": 7,
-    "course": "AB/BC",
+    "course": "BC",
     "topic": "Euler's method (BC)",
     "difficulty": "Hard",
     "stem": "Given $\\dfrac{dy}{dx}=x+y$ and $y(0)=1$, use Euler's method with $\\Delta x=2$ to estimate $y(2)$.",
@@ -2616,15 +2616,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "BC",
     "topic": "Parametric derivatives & arc length",
     "difficulty": "Medium",
-    "stem": "For the parametric curve $x=t^{1}$, $y=t^{2}$, find $\\dfrac{dy}{dx}$.",
+    "stem": "For the parametric curve $x=t$, $y=t^{2}$, find $\\dfrac{dy}{dx}$.",
     "choices": [
-      "2t^{1}",
+      "\\dfrac{1}{2t}",
       "2t",
       "\\frac{1}{2}t",
-      "\\dfrac{2t^{1}}{1}"
+      "2"
     ],
     "answer": 1,
-    "solution": "$\\dfrac{dy}{dx}=\\dfrac{2t^{1}}{1t^{0}}=2t$."
+    "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{2t}{1}=2t$."
   },
   {
     "id": "g-u9-3",
@@ -2664,15 +2664,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "BC",
     "topic": "Parametric derivatives & arc length",
     "difficulty": "Medium",
-    "stem": "For the parametric curve $x=t^{1}$, $y=t^{3}$, find $\\dfrac{dy}{dx}$.",
+    "stem": "For the parametric curve $x=t$, $y=t^{3}$, find $\\dfrac{dy}{dx}$.",
     "choices": [
-      "0",
+      "\\dfrac{1}{3t^{2}}",
       "\\frac{1}{3}t^{2}",
-      "\\dfrac{3t^{2}}{1}",
+      "6t",
       "3t^{2}"
     ],
     "answer": 3,
-    "solution": "$\\dfrac{dy}{dx}=\\dfrac{3t^{2}}{1t^{0}}=3t^{2}$."
+    "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{3t^{2}}{1}=3t^{2}$."
   },
   {
     "id": "g-u9-6",

@@ -40,7 +40,7 @@ window.AP_CALC_QUESTIONS = [
     solution: "Multiply by the conjugate: $\\dfrac{1-\\cos x}{x^2}\\cdot\\dfrac{1+\\cos x}{1+\\cos x}=\\dfrac{\\sin^2 x}{x^2(1+\\cos x)}\\to\\dfrac{1}{2}$."
   },
   {
-    id: "u1-6", unit: 1, course: "AB/BC", topic: "Limits at infinity", difficulty: "Medium",
+    id: "u1-6", unit: 1, course: "AB/BC", topic: "Estimating & evaluating limits", difficulty: "Medium",
     stem: "Evaluate $\\displaystyle\\lim_{x\\to 2^{+}}\\frac{1}{x-2}$.",
     choices: ["$0$", "$+\\infty$", "$-\\infty$", "$\\dfrac{1}{2}$"],
     answer: 1,
@@ -1018,7 +1018,7 @@ window.AP_CALC_QUESTIONS = [
   {
     id: "u3-17", unit: 3, course: "AB/BC", topic: "Implicit differentiation", difficulty: "Medium",
     stem: "If $\\sin y=x$, find $\\dfrac{dy}{dx}$.",
-    choices: ["$\\cos y$", "$\\sec y$", "$\\csc y$", "$\\dfrac{1}{\\sin y}$"],
+    choices: ["$\\cos y$", "$\\sec y$", "$\\csc y$", "$-\\sec y$"],
     answer: 1,
     solution: "Differentiate: $\\cos y\\,y'=1$, so $y'=\\dfrac{1}{\\cos y}=\\sec y$."
   },
