@@ -905,13 +905,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "difficulty": "Medium",
     "stem": "If $x^{2}+y^{2}=10$, find $\\dfrac{dy}{dx}$.",
     "choices": [
-      "\\dfrac{x^{1}}{y^{1}}",
-      "-\\dfrac{x^{1}}{y^{1}}",
+      "\\dfrac{x}{y}",
       "-\\dfrac{x}{y}",
-      "-\\dfrac{y^{1}}{x^{1}}"
+      "-\\dfrac{y}{x}",
+      "\\dfrac{10-x^2}{2y}"
     ],
     "answer": 1,
-    "solution": "Differentiate implicitly: $2x^{1}+2y^{1}y'=0$."
+    "solution": "Differentiate implicitly: $2x+2y\\,y'=0$, so $y'=-\\dfrac{x}{y}$."
   },
   {
     "id": "h-u3-15",
@@ -1111,7 +1111,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=49$ to estimate $f'(49)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=49$ is $L(x)=f(49)+m(x-49)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{14}",
       "\\frac{1}{49}",
@@ -1127,7 +1127,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=64$ to estimate $f'(64)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=64$ is $L(x)=f(64)+m(x-64)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{8}",
       "\\frac{1}{64}",
@@ -1143,7 +1143,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
     "course": "AB/BC",
     "topic": "Linear approximation",
     "difficulty": "Hard",
-    "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=100$ to estimate $f'(100)$.",
+    "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=100$ is $L(x)=f(100)+m(x-100)$. What is the slope $m$?",
     "choices": [
       "\\frac{1}{100}",
       "10",
@@ -1228,7 +1228,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
       "c=8",
       "c=4",
       "c=0",
-      "0"
+      "\\text{No such } c \\text{ exists}"
     ],
     "answer": 1,
     "solution": "$f'(c)=\\dfrac{64-0}{8}=8$, and $f'(x)=2x$, so $c=4$."
@@ -2188,7 +2188,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
       "2",
       "1",
       "\\dfrac{1}{2}",
-      "\\frac{1}{2}"
+      "\\frac{1}{4}"
     ],
     "answer": 2,
     "solution": "$e^x=\\sum\\dfrac{x^n}{n!}$, so the coefficient of $x^{2}$ is $\\dfrac{1}{2!}$."

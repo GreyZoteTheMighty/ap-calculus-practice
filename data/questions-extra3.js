@@ -5271,12 +5271,12 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Derivatives of e^x, ln x, sin, cos",
   "difficulty": "Easy",
-  "stem": "Find $\\dfrac{d}{dx}\\left[1e^{x}\\right]$.",
+  "stem": "Find $\\dfrac{d}{dx}\\left[e^{x}\\right]$.",
   "choices": [
    "1",
-   "1e^{x}",
-   "1xe^{x-1}",
-   "e^{x}"
+   "e^{x}",
+   "xe^{x-1}",
+   "xe^{x}"
   ],
   "answer": 1,
   "solution": "The derivative of $e^x$ is $e^x$."
@@ -5849,13 +5849,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "difficulty": "Medium",
   "stem": "If $x^{2}+y^{2}=4$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "-\\dfrac{y^{1}}{x^{1}}",
-   "\\dfrac{x^{1}}{y^{1}}",
-   "-\\dfrac{x^{1}}{y^{1}}",
-   "-\\dfrac{x}{y}"
+   "\\dfrac{x}{y}",
+   "-\\dfrac{y}{x}",
+   "-\\dfrac{x}{y}",
+   "\\dfrac{4-x^2}{2y}"
   ],
   "answer": 2,
-  "solution": "$2x^{1}+2y^{1}y'=0$."
+  "solution": "Differentiate implicitly: $2x+2y\\,y'=0$, so $y'=-\\dfrac{x}{y}$."
  },
  {
   "id": "k-u3-33",
@@ -5865,13 +5865,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "difficulty": "Medium",
   "stem": "If $x^{2}+y^{2}=9$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "-\\dfrac{x^{1}}{y^{1}}",
-   "\\dfrac{x^{1}}{y^{1}}",
    "-\\dfrac{x}{y}",
-   "-\\dfrac{y^{1}}{x^{1}}"
+   "\\dfrac{x}{y}",
+   "-\\dfrac{y}{x}",
+   "\\dfrac{9-x^2}{2y}"
   ],
   "answer": 0,
-  "solution": "$2x^{1}+2y^{1}y'=0$."
+  "solution": "Differentiate implicitly: $2x+2y\\,y'=0$, so $y'=-\\dfrac{x}{y}$."
  },
  {
   "id": "k-u3-34",
@@ -5881,13 +5881,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "difficulty": "Medium",
   "stem": "If $x^{2}+y^{2}=16$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "-\\dfrac{x^{1}}{y^{1}}",
    "-\\dfrac{x}{y}",
-   "-\\dfrac{y^{1}}{x^{1}}",
-   "\\dfrac{x^{1}}{y^{1}}"
+   "\\dfrac{x}{y}",
+   "-\\dfrac{y}{x}",
+   "\\dfrac{16-x^2}{2y}"
   ],
   "answer": 0,
-  "solution": "$2x^{1}+2y^{1}y'=0$."
+  "solution": "Differentiate implicitly: $2x+2y\\,y'=0$, so $y'=-\\dfrac{x}{y}$."
  },
  {
   "id": "k-u3-35",
@@ -5897,13 +5897,13 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "difficulty": "Medium",
   "stem": "If $x^{2}+y^{2}=25$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "\\dfrac{x^{1}}{y^{1}}",
-   "-\\dfrac{x}{y}",
-   "-\\dfrac{y^{1}}{x^{1}}",
-   "-\\dfrac{x^{1}}{y^{1}}"
+   "\\dfrac{x}{y}",
+   "-\\dfrac{y}{x}",
+   "\\dfrac{25-x^2}{2y}",
+   "-\\dfrac{x}{y}"
   ],
   "answer": 3,
-  "solution": "$2x^{1}+2y^{1}y'=0$."
+  "solution": "Differentiate implicitly: $2x+2y\\,y'=0$, so $y'=-\\dfrac{x}{y}$."
  },
  {
   "id": "k-u3-36",
@@ -8855,7 +8855,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=4$ to find $f'(4)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=4$ is $L(x)=f(4)+m(x-4)$. What is the slope $m$?",
   "choices": [
    "2",
    "0",
@@ -8871,7 +8871,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=9$ to find $f'(9)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=9$ is $L(x)=f(9)+m(x-9)$. What is the slope $m$?",
   "choices": [
    "3",
    "\\frac{1}{9}",
@@ -8887,7 +8887,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=16$ to find $f'(16)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=16$ is $L(x)=f(16)+m(x-16)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{8}",
    "\\frac{1}{16}",
@@ -8903,7 +8903,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=25$ to find $f'(25)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=25$ is $L(x)=f(25)+m(x-25)$. What is the slope $m$?",
   "choices": [
    "5",
    "\\frac{1}{5}",
@@ -8919,7 +8919,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=36$ to find $f'(36)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=36$ is $L(x)=f(36)+m(x-36)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{12}",
    "\\frac{1}{6}",
@@ -8935,7 +8935,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=49$ to find $f'(49)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=49$ is $L(x)=f(49)+m(x-49)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{49}",
    "\\frac{1}{7}",
@@ -8951,7 +8951,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=64$ to find $f'(64)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=64$ is $L(x)=f(64)+m(x-64)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{16}",
    "\\frac{1}{8}",
@@ -8967,7 +8967,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=81$ to find $f'(81)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=81$ is $L(x)=f(81)+m(x-81)$. What is the slope $m$?",
   "choices": [
    "9",
    "\\frac{1}{81}",
@@ -8983,7 +8983,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=100$ to find $f'(100)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=100$ is $L(x)=f(100)+m(x-100)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{10}",
    "\\frac{1}{100}",
@@ -8999,7 +8999,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=121$ to find $f'(121)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=121$ is $L(x)=f(121)+m(x-121)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{11}",
    "\\frac{1}{121}",
@@ -9015,7 +9015,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=144$ to find $f'(144)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=144$ is $L(x)=f(144)+m(x-144)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{144}",
    "\\frac{1}{24}",
@@ -9031,7 +9031,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=169$ to find $f'(169)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=169$ is $L(x)=f(169)+m(x-169)$. What is the slope $m$?",
   "choices": [
    "13",
    "\\frac{1}{169}",
@@ -9047,7 +9047,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=196$ to find $f'(196)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=196$ is $L(x)=f(196)+m(x-196)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{28}",
    "\\frac{1}{196}",
@@ -9063,7 +9063,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=225$ to find $f'(225)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=225$ is $L(x)=f(225)+m(x-225)$. What is the slope $m$?",
   "choices": [
    "\\frac{1}{30}",
    "\\frac{1}{15}",
@@ -9079,7 +9079,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Linear approximation",
   "difficulty": "Hard",
-  "stem": "Use the linearization of $f(x)=\\sqrt{x}$ at $x=256$ to find $f'(256)$.",
+  "stem": "The linearization of $f(x)=\\sqrt{x}$ at $x=256$ is $L(x)=f(256)+m(x-256)$. What is the slope $m$?",
   "choices": [
    "16",
    "\\frac{1}{256}",
@@ -10091,7 +10091,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "choices": [
    "c=\\frac{1}{2}",
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=1"
   ],
   "answer": 0,
@@ -10106,7 +10106,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,3]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=\\frac{3}{2}",
    "c=3"
   ],
@@ -10122,7 +10122,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,5]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=5",
    "c=\\frac{5}{2}"
   ],
@@ -10138,7 +10138,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,7]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=7",
    "c=\\frac{7}{2}"
   ],
@@ -10155,7 +10155,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "choices": [
    "c=9",
    "c=\\frac{9}{2}",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=0"
   ],
   "answer": 1,
@@ -10170,7 +10170,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,10]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=5",
    "c=10"
   ],
@@ -10187,7 +10187,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "choices": [
    "c=\\frac{11}{2}",
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=11"
   ],
   "answer": 0,
@@ -10202,7 +10202,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,12]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=0",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=12",
    "c=6"
   ],
@@ -10219,7 +10219,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "choices": [
    "c=13",
    "c=\\frac{13}{2}",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=0"
   ],
   "answer": 1,
@@ -10233,7 +10233,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "difficulty": "Medium",
   "stem": "For $f(x)=x^2$ on $[0,14]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=14",
    "c=0",
    "c=7"
@@ -10250,7 +10250,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,15]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=\\frac{15}{2}",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=15",
    "c=0"
   ],
@@ -10268,7 +10268,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "c=8",
    "c=0",
    "c=16",
-   "0"
+   "\\text{No such } c \\text{ exists}"
   ],
   "answer": 0,
   "solution": "$f'(c)=\\dfrac{256-0}{16}=16$, so $2c=16$."
@@ -10282,7 +10282,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,17]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=\\frac{17}{2}",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=0",
    "c=17"
   ],
@@ -10298,7 +10298,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,18]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=9",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=18",
    "c=0"
   ],
@@ -10314,7 +10314,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,19]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=19",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=\\frac{19}{2}",
    "c=0"
   ],
@@ -10332,7 +10332,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "c=0",
    "c=10",
    "c=20",
-   "0"
+   "\\text{No such } c \\text{ exists}"
   ],
   "answer": 1,
   "solution": "$f'(c)=\\dfrac{400-0}{20}=20$, so $2c=20$."
@@ -10346,7 +10346,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "stem": "For $f(x)=x^2$ on $[0,21]$, find the value $c$ from the Mean Value Theorem.",
   "choices": [
    "c=\\frac{21}{2}",
-   "0",
+   "\\text{No such } c \\text{ exists}",
    "c=21",
    "c=0"
   ],
@@ -11143,12 +11143,12 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Increasing/decreasing & extrema",
   "difficulty": "Medium",
-  "stem": "If $f'(x)=(x-(-6))(x-(0))$, at which $x$ does $f$ have a local minimum?",
+  "stem": "If $f'(x)=x(x+6)$, at which $x$ does $f$ have a local minimum?",
   "choices": [
    "x=0",
    "f has no local minimum",
    "x=-6",
-   "0"
+   "x=6"
   ],
   "answer": 0,
   "solution": "$f'$ changes $-\\to+$ at the larger root $x=0$."
@@ -13735,7 +13735,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\sin(x^2)\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\sin(t^2)\\,dt$, find $g'(x)$.",
   "choices": [
    "x\\,\\sin(x^2)",
    "\\int \\sin(x^2)\\,dx",
@@ -13743,7 +13743,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "\\sin(x^2)"
   ],
   "answer": 3,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\sin(x^2)$."
  },
  {
   "id": "k-u6-80",
@@ -13751,7 +13751,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\cos(3x)\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\cos(3t)\\,dt$, find $g'(x)$.",
   "choices": [
    "x\\,\\cos(3x)",
    "\\int \\cos(3x)\\,dx",
@@ -13759,7 +13759,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "\\cos(3x)"
   ],
   "answer": 3,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\cos(3x)$."
  },
  {
   "id": "k-u6-81",
@@ -13767,7 +13767,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x e^{x^3}\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x e^{t^3}\\,dt$, find $g'(x)$.",
   "choices": [
    "e^{x^3}",
    "0",
@@ -13775,7 +13775,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "x\\,e^{x^3}"
   ],
   "answer": 0,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=e^{x^3}$."
  },
  {
   "id": "k-u6-82",
@@ -13783,7 +13783,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\sqrt{x^4+1}\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\sqrt{t^4+1}\\,dt$, find $g'(x)$.",
   "choices": [
    "0",
    "\\int \\sqrt{x^4+1}\\,dx",
@@ -13791,7 +13791,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "\\sqrt{x^4+1}"
   ],
   "answer": 3,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\sqrt{x^4+1}$."
  },
  {
   "id": "k-u6-83",
@@ -13799,7 +13799,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\ln(x^2+1)\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\ln(t^2+1)\\,dt$, find $g'(x)$.",
   "choices": [
    "\\int \\ln(x^2+1)\\,dx",
    "0",
@@ -13807,7 +13807,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "\\ln(x^2+1)"
   ],
   "answer": 3,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\ln(x^2+1)$."
  },
  {
   "id": "k-u6-84",
@@ -13815,7 +13815,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\tan(x^2)\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\tan(t^2)\\,dt$, find $g'(x)$.",
   "choices": [
    "0",
    "\\int \\tan(x^2)\\,dx",
@@ -13823,7 +13823,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "x\\,\\tan(x^2)"
   ],
   "answer": 2,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\tan(x^2)$."
  },
  {
   "id": "k-u6-85",
@@ -13831,7 +13831,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x x^5\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x t^5\\,dt$, find $g'(x)$.",
   "choices": [
    "x^5",
    "x\\,x^5",
@@ -13839,7 +13839,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "0"
   ],
   "answer": 0,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=x^5$."
  },
  {
   "id": "k-u6-86",
@@ -13847,7 +13847,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x e^{2x}\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x e^{2t}\\,dt$, find $g'(x)$.",
   "choices": [
    "0",
    "e^{2x}",
@@ -13855,7 +13855,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "\\int e^{2x}\\,dx"
   ],
   "answer": 1,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=e^{2x}$."
  },
  {
   "id": "k-u6-87",
@@ -13863,7 +13863,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\cos(x^3)\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\cos(t^3)\\,dt$, find $g'(x)$.",
   "choices": [
    "\\int \\cos(x^3)\\,dx",
    "x\\,\\cos(x^3)",
@@ -13871,7 +13871,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "0"
   ],
   "answer": 2,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\cos(x^3)$."
  },
  {
   "id": "k-u6-88",
@@ -13879,7 +13879,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "AB/BC",
   "topic": "Fundamental Theorem of Calculus",
   "difficulty": "Medium",
-  "stem": "If $g(x)=\\displaystyle\\int_0^x \\sin(5x)\\,dt$ (integrand in $t$), find $g'(x)$.",
+  "stem": "If $g(x)=\\displaystyle\\int_0^x \\sin(5t)\\,dt$, find $g'(x)$.",
   "choices": [
    "0",
    "x\\,\\sin(5x)",
@@ -13887,7 +13887,7 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
    "\\int \\sin(5x)\\,dx"
   ],
   "answer": 2,
-  "solution": "By the FTC, $g'(x)$ is the integrand at $x$."
+  "solution": "By the Fundamental Theorem of Calculus (Part 1), $\\dfrac{d}{dx}\\displaystyle\\int_0^x f(t)\\,dt=f(x)$, so $g'(x)=\\sin(5x)$."
  },
  {
   "id": "k-u6-89",
@@ -19943,15 +19943,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{2}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{2}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
    "2t",
+   "\\dfrac{1}{2t}",
    "\\frac{1}{2}t",
-   "2t^{1}",
-   "\\dfrac{2t^{1}}{1}"
+   "2"
   ],
   "answer": 0,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{2t^{1}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{2t}{1}=2t$."
  },
  {
   "id": "k-u9-2",
@@ -19959,15 +19959,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{3}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{3}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
    "3t^{2}",
+   "\\dfrac{1}{3t^{2}}",
    "\\frac{1}{3}t^{2}",
-   "0",
-   "\\dfrac{3t^{2}}{1}"
+   "6t"
   ],
   "answer": 0,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{3t^{2}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{3t^{2}}{1}=3t^{2}$."
  },
  {
   "id": "k-u9-3",
@@ -19975,15 +19975,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{4}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{4}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "0",
-   "\\dfrac{4t^{3}}{1}",
+   "\\dfrac{1}{4t^{3}}",
    "\\frac{1}{4}t^{3}",
+   "12t^{2}",
    "4t^{3}"
   ],
   "answer": 3,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{4t^{3}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{4t^{3}}{1}=4t^{3}$."
  },
  {
   "id": "k-u9-4",
@@ -19991,15 +19991,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{5}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{5}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "\\dfrac{5t^{4}}{1}",
+   "\\dfrac{1}{5t^{4}}",
    "5t^{4}",
    "\\frac{1}{5}t^{4}",
-   "0"
+   "20t^{3}"
   ],
   "answer": 1,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{5t^{4}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{5t^{4}}{1}=5t^{4}$."
  },
  {
   "id": "k-u9-5",
@@ -20007,15 +20007,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{6}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{6}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "\\frac{1}{6}t^{5}",
+   "\\dfrac{1}{6t^{5}}",
    "6t^{5}",
-   "0",
-   "\\dfrac{6t^{5}}{1}"
+   "\\frac{1}{6}t^{5}",
+   "30t^{4}"
   ],
   "answer": 1,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{6t^{5}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{6t^{5}}{1}=6t^{5}$."
  },
  {
   "id": "k-u9-6",
@@ -20023,15 +20023,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{7}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{7}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "\\dfrac{7t^{6}}{1}",
+   "\\dfrac{1}{7t^{6}}",
    "7t^{6}",
-   "0",
-   "\\frac{1}{7}t^{6}"
+   "\\frac{1}{7}t^{6}",
+   "42t^{5}"
   ],
   "answer": 1,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{7t^{6}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{7t^{6}}{1}=7t^{6}$."
  },
  {
   "id": "k-u9-7",
@@ -20039,15 +20039,15 @@ window.AP_CALC_QUESTIONS = (window.AP_CALC_QUESTIONS || []).concat(
   "course": "BC",
   "topic": "Parametric derivatives & arc length",
   "difficulty": "Medium",
-  "stem": "For $x=t^{1}$, $y=t^{8}$, find $\\dfrac{dy}{dx}$.",
+  "stem": "For $x=t$, $y=t^{8}$, find $\\dfrac{dy}{dx}$.",
   "choices": [
-   "\\dfrac{8t^{7}}{1}",
-   "0",
+   "\\dfrac{1}{8t^{7}}",
    "\\frac{1}{8}t^{7}",
+   "56t^{6}",
    "8t^{7}"
   ],
   "answer": 3,
-  "solution": "$\\dfrac{dy/dt}{dx/dt}=\\dfrac{8t^{7}}{1t^{0}}$."
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{dy/dt}{dx/dt}=\\dfrac{8t^{7}}{1}=8t^{7}$."
  },
  {
   "id": "k-u9-8",
