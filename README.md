@@ -8,8 +8,15 @@ no cost — it runs entirely in the browser.
 
 [![Open the app](https://img.shields.io/badge/%E2%96%B6%20Open%20the%20app-4f46e5?style=for-the-badge)](https://greyzotethemighty.github.io/ap-calculus-practice/)
 
-Just click the button — it opens in your browser. (You can also "Add to Home Screen" on a
-phone, or bookmark it, for one-tap access.)
+Just click the button — it opens in your browser.
+
+### Install it as an app
+
+It gets its own icon and window, and works offline once it has been opened online.
+
+- **iPhone / iPad** — open it in Safari, tap **Share**, then **Add to Home Screen**.
+- **Android** — open it in Chrome and tap **Install app** at the top (or menu → **Add to Home screen**).
+- **Windows / Mac / Chromebook** — open it in Chrome or Edge and click **Install app** at the top.
 
 ![AP Calculus Practice](https://img.shields.io/badge/AP-Calculus%20AB%20%26%20BC-4f46e5) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -22,6 +29,7 @@ phone, or bookmark it, for one-tap access.)
 - **Filters** — by course (AB / BC), by difficulty (Easy / Medium / Hard), and set length.
 - **Worked solutions** — every problem explains the answer.
 - **Real math rendering** — LaTeX via [MathJax](https://www.mathjax.org/).
+- **Works offline** — installable on phones and computers.
 - **Codebase** — HTML, CSS, and JavaScript.
 
 ## Units covered
@@ -43,6 +51,9 @@ phone, or bookmark it, for one-tap access.)
 ## License
 
 [MIT](LICENSE) — free for anyone to use, modify, and share.
+
+The bundled files in `vendor/` keep their own licenses: MathJax (Apache 2.0) and the fonts
+(SIL Open Font License).
 
 ---
 
